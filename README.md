@@ -1,3 +1,5 @@
+Note: historical_data.csv exceeds GitHub's web upload size limit and was excluded from the repository. The analysis notebook contains the complete workflow used on the original dataset.
+
 # Trader Behavior Analysis Using Market Sentiment
 
 ## Project Overview
